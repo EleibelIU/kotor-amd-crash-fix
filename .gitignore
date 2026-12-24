@@ -1,0 +1,25 @@
+# Never commit game files, driver files, other people's mods or crash dumps
+*.exe
+*.dll
+*.asi
+*.addon32
+*.bak
+*.dmp
+*.log
+*.ini
+*.erf
+*.rim
+*.mod
+*.key
+*.bif
+*.tlk
+*.tga
+*.tpc
+*.txi
+*.mdl
+*.mdx
+*.zip
+*.rar
+*.7z
+saves/
+Override/
